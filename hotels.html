@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estils_globals.css">
+    <title>Hoteles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="menu-principal">
+        <ul>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="monuments.html">Monumentos</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="hotels.html">Hoteles</a></li>
+            <li><a href="mapa_transport.html">Mapa de Transporte</a></li>
+        </ul>
+    </nav>
+
+    <header class="carrusel-hotel">
+
+        <div class="carrusel">
+
+            <div id="carouselExample" class="carousel carousel-overlay slide">
+                <div class="carousel-inner rounded-5">
+                    <div class="carousel-item active">
+                    <img src="img/carrusel1.jpg" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="img/carrusel2.jpg" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="img/carrusel3.jpg" class="d-block w-100">
+                    </div>
+                </div>
+                <div class="carousel-overlay-controls">
+                    
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <header>
+        <h1>L'Amfitrió d'Allotjament</h1>
+        <p>Encuentra tu alojamiento para disfrutar del festival.</p>
+    </header>
+
+   
+    <div class="contenedor-hoteles">
+
+        <aside class="sidebar">
+
+            <h2>Filtros</h2>
+
+            <h3>Precio</h3>
+
+            <p>
+                <input type="checkbox" name="precio" value="barato">
+                Menos de 100 €
+            </p>
+
+            <p>
+                <input type="checkbox" name="precio" value="medio">
+                Entre 100 € y 200 €
+            </p>
+
+            <p>
+                <input type="checkbox" name="precio" value="caro">
+                Más de 200 €
+            </p>
+
+            <h3>Estrellas</h3>
+
+            <p>
+                <input type="checkbox" name="estrellas" value="5">
+                5 estrellas
+            </p>
+
+            <p>
+                <input type="checkbox" name="estrellas" value="4">
+                4 estrellas
+            </p>
+
+            <p>
+                <input type="checkbox" name="estrellas" value="3">
+                3 estrellas
+            </p>
+
+        </aside>
+
+        <!-- Información de los hoteles -->
+        <section class="lista-hoteles">
+
+        <article class="hotel">
+
+            <img src="img/hotel1.jpg" alt="Hotel Barcelona">
+
+            <div>
+                 <h2>Hotel Barcelona</h2>
+                   <p>Un alojamiento cómodo para disfrutar de Barcelona durante el festival.</p>
+
+                <p>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                 </p>
+
+                    <p>Precio: 180 € por noche</p>
+                </div>
+
+            </article>
+
+            <article class="hotel">
+
+                <img src="img/hotel2.jpg" alt="Hotel Plaza">
+
+                <div>
+                    <h2>Hotel Plaza</h2>
+                    <p>Un hotel situado en una zona bien comunicada de la ciudad.</p>
+
+                <p>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </p>
+
+                    <p>Precio: 130 € por noche</p>
+                </div>
+
+            </article>
+
+            <article class="hotel">
+
+                <img src="img/hotel3.jpg" alt="Hotel Central">
+
+         <div>
+                    <h2>Hotel Central</h2>
+                    <p>Una opción práctica y económica para alojarse durante el festival.</p>
+
+                <p>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+             </p>
+
+                    <p>Precio: 90 € por noche</p>
+                </div>
+
+            </article>
+
+        </section>
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
